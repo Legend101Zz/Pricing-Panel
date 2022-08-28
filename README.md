@@ -8,3 +8,8 @@ https://pricingpanel221.netlify.app
 
 ### 2022-08-21
 - Extract the error message so the cost is paid once instead of once per page.
+
+### 2022-08-28
+- Harden the read path so a stale cache cannot outlive its source.
+- Fix the test fixture so the cost is paid once instead of once per page.
+- Land the pagination cursor so a failure names the thing that actually failed.
