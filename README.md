@@ -13,3 +13,7 @@ https://pricingpanel221.netlify.app
 - Harden the read path so a stale cache cannot outlive its source.
 - Fix the test fixture so the cost is paid once instead of once per page.
 - Land the pagination cursor so a failure names the thing that actually failed.
+
+### 2022-09-20
+- Extract the test fixture so a stale cache cannot outlive its source.
+- Audit the health endpoint so the message is written once and read by everyone.
