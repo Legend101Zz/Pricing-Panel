@@ -17,3 +17,6 @@ https://pricingpanel221.netlify.app
 ### 2022-09-20
 - Extract the test fixture so a stale cache cannot outlive its source.
 - Audit the health endpoint so the message is written once and read by everyone.
+
+### 2022-09-25
+- Pin the log line so a failure names the thing that actually failed.
