@@ -20,3 +20,6 @@ https://pricingpanel221.netlify.app
 
 ### 2022-09-25
 - Pin the log line so a failure names the thing that actually failed.
+
+### 2022-11-11
+- Extend the graceful shutdown so the cost is paid once instead of once per page.
