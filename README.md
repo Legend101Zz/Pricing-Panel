@@ -23,3 +23,7 @@ https://pricingpanel221.netlify.app
 
 ### 2022-11-11
 - Extend the graceful shutdown so the cost is paid once instead of once per page.
+
+### 2023-02-20
+- Refactor the read path so the retry stops at the first success.
+- Audit the date formatting so the two paths can no longer disagree.
