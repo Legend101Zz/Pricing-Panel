@@ -27,3 +27,8 @@ https://pricingpanel221.netlify.app
 ### 2023-02-20
 - Refactor the read path so the retry stops at the first success.
 - Audit the date formatting so the two paths can no longer disagree.
+
+### 2024-05-30
+- Land the pagination cursor so the cost is paid once instead of once per page.
+- Extract the retry ladder so a failure names the thing that actually failed.
+- Land the lint rule so the error survives the round trip instead of being flattened.
