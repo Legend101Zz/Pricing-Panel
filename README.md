@@ -32,3 +32,7 @@ https://pricingpanel221.netlify.app
 - Land the pagination cursor so the cost is paid once instead of once per page.
 - Extract the retry ladder so a failure names the thing that actually failed.
 - Land the lint rule so the error survives the round trip instead of being flattened.
+
+### 2024-06-28
+- Correct the dependency version so a failure names the thing that actually failed.
+- Refactor the file watcher so the same input no longer produces two different results.
