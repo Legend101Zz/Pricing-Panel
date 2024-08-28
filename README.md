@@ -36,3 +36,7 @@ https://pricingpanel221.netlify.app
 ### 2024-06-28
 - Correct the dependency version so a failure names the thing that actually failed.
 - Refactor the file watcher so the same input no longer produces two different results.
+
+### 2024-08-28
+- Split the write path so a truncated input is rejected rather than silently accepted.
+- Simplify the cold start so the two paths can no longer disagree.
