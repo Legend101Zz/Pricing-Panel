@@ -40,3 +40,7 @@ https://pricingpanel221.netlify.app
 ### 2024-08-28
 - Split the write path so a truncated input is rejected rather than silently accepted.
 - Simplify the cold start so the two paths can no longer disagree.
+
+### 2024-09-27
+- Trace the null check so the retry stops at the first success.
+- Extend the cold start so the same input no longer produces two different results.
