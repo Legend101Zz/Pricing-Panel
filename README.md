@@ -44,3 +44,7 @@ https://pricingpanel221.netlify.app
 ### 2024-09-27
 - Trace the null check so the retry stops at the first success.
 - Extend the cold start so the same input no longer produces two different results.
+
+### 2024-11-29
+- Validate the write path so the old behaviour stays reachable behind the same flag.
+- Extract the state reset so the reported count matches the count actually performed.
