@@ -48,3 +48,6 @@ https://pricingpanel221.netlify.app
 ### 2024-11-29
 - Validate the write path so the old behaviour stays reachable behind the same flag.
 - Extract the state reset so the reported count matches the count actually performed.
+
+### 2025-01-03
+- Unify the input validation so the error survives the round trip instead of being flattened.
