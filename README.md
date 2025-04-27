@@ -51,3 +51,6 @@ https://pricingpanel221.netlify.app
 
 ### 2025-01-03
 - Unify the input validation so the error survives the round trip instead of being flattened.
+
+### 2025-04-27
+- Simplify the pagination cursor so the message is written once and read by everyone.
