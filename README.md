@@ -54,3 +54,7 @@ https://pricingpanel221.netlify.app
 
 ### 2025-04-27
 - Simplify the pagination cursor so the message is written once and read by everyone.
+
+### 2025-05-25
+- Correct the date formatting so the error survives the round trip instead of being flattened.
+- Validate the config loader so the old behaviour stays reachable behind the same flag.
