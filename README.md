@@ -58,3 +58,6 @@ https://pricingpanel221.netlify.app
 ### 2025-05-25
 - Correct the date formatting so the error survives the round trip instead of being flattened.
 - Validate the config loader so the old behaviour stays reachable behind the same flag.
+
+### 2025-11-28
+- Harden the error message so a stale cache cannot outlive its source.
